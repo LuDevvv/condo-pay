@@ -1,0 +1,15 @@
+name = "condo-pay-api"
+main = "src/index.ts"
+compatibility_date = "2024-02-03"
+
+[vars]
+# DATABASE_URL will be set in dashboard/secrets
+# ADMIN_SECRET_KEY will be set in dashboard/secrets
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "condo-vouchers"
+
+[observability]
+enabled = true
+head_sampling_rate = 1

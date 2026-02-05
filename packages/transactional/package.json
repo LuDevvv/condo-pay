@@ -1,0 +1,14 @@
+{
+    "name": "@condo/transactional",
+    "version": "0.0.1",
+    "main": "src/index.ts",
+    "dependencies": {
+        "react": "^18.0.0",
+        "resend": "^3.0.0",
+        "zod": "3.24.1"
+    },
+    "devDependencies": {
+        "@types/react": "^18.0.0",
+        "typescript": "^5.3.3"
+    }
+}

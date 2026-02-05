@@ -1,0 +1,19 @@
+{
+    "name": "@condo/db",
+    "version": "0.0.1",
+    "main": "src/index.ts",
+    "scripts": {
+        "generate": "drizzle-kit generate:pg",
+        "push": "drizzle-kit push:pg"
+    },
+    "dependencies": {
+        "@neondatabase/serverless": "^1.0.2",
+        "drizzle-orm": "^0.45.1",
+        "postgres": "^3.4.3",
+        "zod": "3.24.1"
+    },
+    "devDependencies": {
+        "drizzle-kit": "^0.31.8",
+        "typescript": "^5.3.3"
+    }
+}

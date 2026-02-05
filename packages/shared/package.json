@@ -1,0 +1,11 @@
+{
+    "name": "@condo/shared",
+    "version": "0.0.1",
+    "main": "src/index.ts",
+    "dependencies": {
+        "zod": "^3.24.1"
+    },
+    "devDependencies": {
+        "typescript": "^5.3.3"
+    }
+}
